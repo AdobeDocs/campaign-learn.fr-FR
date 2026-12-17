@@ -28,15 +28,15 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '133'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # Adapter le connecteur SMS à votre fournisseur SMPP
 
 Découvrez comment adapter le connecteur SMS à votre fournisseur SMPP. Réglez les paramètres SMS pour gérer les limites de connexion. Découvrez comment configurer le débit maximal, la fenêtre d’envoi et le chiffrement avec TLS.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453875?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/343622?quality=12&learn=on){transcript=true}
 
 Voir [Protocole et paramètres du connecteur SMS](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-protocol) pour obtenir plus d’informations sur le protocole SMPP, les détails des paramètres de compte externe ou la résolution des problèmes les plus courants.

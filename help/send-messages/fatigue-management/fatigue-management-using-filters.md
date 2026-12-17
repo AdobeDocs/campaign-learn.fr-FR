@@ -1,5 +1,5 @@
 ---
-title: Gestion de la lassitude à l’aide de filtres prédéfinis
+title: Gestion De La Lassitude À L’Aide De Filtres Prédéfinis
 description: Découvrez comment mettre en œuvre la gestion de la lassitude dans Adobe Campaign à l’aide de filtres.
 feature: Fatigue Management
 jira: KT-7958
@@ -32,14 +32,14 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '48'
-ht-degree: 100%
+ht-degree: 89%
 ---
 # Gestion de la lassitude à l’aide de filtres prédéfinis
 
 La gestion de la lassitude contrôle la fréquence et le nombre des messages afin d&#39;éviter une sollicitation excessive des destinataires.
 Découvrez comment implémenter la gestion de la lassitude dans Adobe Campaign à l&#39;aide de filtres.
 
->[!VIDEO](https://video.tv.adobe.com/v/3444602?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333778?quality=12&learn=on){transcript=true}

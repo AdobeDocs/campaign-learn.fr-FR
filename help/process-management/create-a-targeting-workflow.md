@@ -1,5 +1,5 @@
 ---
-title: Créer un workflow de ciblage
+title: Création d’un workflow de ciblage
 description: Découvrez comment définir plusieurs cibles de diffusion à l'aide d'un workflow de ciblage.
 feature: Workflows, Targeting Activity, Query Editor
 jira: KT-7980
@@ -34,10 +34,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '47'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Créer un workflow de ciblage
 
@@ -45,4 +45,4 @@ Adobe Campaign utilise des workflows pour réaliser des campagnes de ciblage, c
 
 Découvrez comment définir plusieurs cibles de diffusion à l&#39;aide d&#39;un workflow de ciblage.
 
->[!VIDEO](https://video.tv.adobe.com/v/3450190?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/342083?quality=12&learn=on){transcript=true}

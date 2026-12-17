@@ -34,15 +34,15 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '82'
-ht-degree: 100%
+ht-degree: 92%
 ---
 # Requête sur les articles et les valeurs d’abonnement des destinataires
 
 Découvrez comment interroger les données à l’aide de différentes dimensions de ciblage et de filtrage, et comment associer les sorties à l’aide d’une intersection pour le cas d’utilisation de la création d’une diffusion de synthèse de contenu automatisée.
 
->[!VIDEO](https://video.tv.adobe.com/v/3452892?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336537?quality=12&learn=on){transcript=true}
 
 Étape suivante : [Envoyer une diffusion aux destinataires abonnés](/help/tutorial-use-soap-apis/send-delivery-to-subscribed-recipients.md)

@@ -1,5 +1,5 @@
 ---
-title: Comment utiliser les populations témoins
+title: Utilisation de populations témoins
 description: Maîtrisez le concept de populations témoins et apprenez à en utiliser une pour votre diffusion.
 feature: Control Groups
 jira: KT-7791
@@ -25,13 +25,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '42'
-ht-degree: 100%
+source-wordcount: '40'
+ht-degree: 92%
 ---
 # Utilisation de populations témoins
 
 Maîtrisez le concept de populations témoins et apprenez à en utiliser une pour votre diffusion.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446920?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335606?quality=12&learn=on){transcript=true}

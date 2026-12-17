@@ -1,5 +1,5 @@
 ---
-title: Dix bonnes pratiques pour le succès d’Adobe Campaign pour les spécialistes marketing
+title: Dix bonnes pratiques pour le succès d’Adobe Campaign pour les professionnels du marketing
 description: Découvrez les dix bonnes pratiques pour aider les utilisateurs et utilisatrices d’Adobe Campaign à déverrouiller et à accélérer la transformation de la consommation numériques pour apporter une meilleure expérience pour leurs clients et clientes.
 doc-type: article
 feature: Personalization, Campaigns, Subscriptions, Deliverability
@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '1354'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # Dix bonnes pratiques pour le succès de [!DNL Adobe Campaign] pour les spécialistes marketing
 

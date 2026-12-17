@@ -1,5 +1,5 @@
 ---
-title: Génération d'un rapport d'analyse descriptive
+title: Génération d’un rapport d’analyse descriptive
 description: Découvrez comment générer un rapport d'analyse descriptive à partir d'un workflow dans Adobe Campaign V8.
 feature: Reporting
 jira: KT-7841
@@ -31,13 +31,13 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '36'
-ht-degree: 100%
+ht-degree: 86%
 ---
 # Génération d&#39;un rapport d&#39;analyse descriptive
 
 Découvrez comment générer un [!UICONTROL rapport d&#39;analyse descriptive] à partir d&#39;un workflow.
 
->[!VIDEO](https://video.tv.adobe.com/v/3448831?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/333994?quality=12&learn=on){transcript=true}

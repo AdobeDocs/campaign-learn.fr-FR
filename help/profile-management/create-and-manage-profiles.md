@@ -33,10 +33,10 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '87'
-ht-degree: 100%
+ht-degree: 95%
 ---
 # Création et gestion des profils
 
@@ -44,4 +44,4 @@ Comprendre le concept de profils. Découvrez comment accéder aux données de pr
 
 Cette vidéo explique également la conformité d&#39;Adobe Campaign avec le Règlement général sur la protection des données (RGPD) et avec la loi sur la protection des données personnelles des consommateurs résidant en Californie (CCPA, California Consumer Privacy Act).
 
->[!VIDEO](https://video.tv.adobe.com/v/3452093?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/334111?quality=12&learn=on){transcript=true}

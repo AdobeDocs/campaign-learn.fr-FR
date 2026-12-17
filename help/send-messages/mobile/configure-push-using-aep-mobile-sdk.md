@@ -1,5 +1,5 @@
 ---
-title: Configuration du canal push à l'aide du SDK Mobile Experience Platform
+title: Configuration des notifications push avec Experience Platform Mobile SDK
 description: Découvrez comment configurer le canal push à l'aide du SDK Mobile Experience Cloud.
 feature: Push
 jira: KT-7960
@@ -28,13 +28,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '47'
-ht-degree: 100%
+source-wordcount: '44'
+ht-degree: 84%
 ---
 # Configuration du canal push à l&#39;aide du SDK Mobile Experience Platform
 
 Cette vidéo explique comment configurer et installer le SDK Adobe Experience Platform Mobile.
 
->[!VIDEO](https://video.tv.adobe.com/v/326579?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/27699?quality=12&learn=on){transcript=true}

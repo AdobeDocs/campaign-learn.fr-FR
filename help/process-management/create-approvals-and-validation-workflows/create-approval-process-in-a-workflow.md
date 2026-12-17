@@ -1,5 +1,5 @@
 ---
-title: Création d’un processus de validation dans un workflow
+title: Création d’un processus d’approbation dans un workflow
 description: Découvrez comment créer un processus de validation dans un workflow pour permettre la révision et la validation de la logique de sélection du ciblage avant le lancement de la diffusion.
 feature: Workflows, Approvals
 jira: KT-9340
@@ -29,13 +29,13 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '66'
-ht-degree: 100%
+ht-degree: 89%
 ---
 # Création d’un processus de validation dans un workflow
 
 Découvrez comment créer un processus de validation dans un workflow pour permettre la révision et la validation de la logique de sélection du ciblage avant le lancement de la diffusion.
 
->[!VIDEO](https://video.tv.adobe.com/v/3442036?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/338830?quality=12&learn=on){transcript=true}

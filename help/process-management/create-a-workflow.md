@@ -1,5 +1,5 @@
 ---
-title: Création dʼun workflow
+title: Création d'un workflow
 description: Cette vidéo explique comment créer un workflow.
 feature: Workflows
 jira: KT-7989
@@ -27,7 +27,7 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '90'
 ht-degree: 100%
@@ -40,4 +40,4 @@ Les workflows interviennent dans différents contextes et à différentes étape
 
 Cette vidéo explique comment créer un workflow dans Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3424574?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/25559?quality=12&learn=on){transcript=true}

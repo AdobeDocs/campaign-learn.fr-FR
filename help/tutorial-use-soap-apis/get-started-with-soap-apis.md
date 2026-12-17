@@ -24,15 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '52'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Prise en main des API SOAP
 
 Découvrez comment générer un jeton de session à l’aide de Postman en vue de l’utiliser dans les demandes d’API.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449477?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336536?quality=12&learn=on){transcript=true}
 
 Vidéo suivante à regarder : [Étape 2 - Ajout de destinataires et d’articles à l’aide de la requête API SOAP](/help/tutorial-use-soap-apis/add-recipients-and-articles-using-soap-api-requests.md)

@@ -36,16 +36,16 @@ level_v2:
     internal-label: Beginner
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '53'
-ht-degree: 100%
+ht-degree: 90%
 ---
 # Configuration et envoi de notifications push
 
 Découvrez comment configurer et envoyer une notification [!DNL push] aux utilisateurs d&#39;une application Android™.
 
->[!VIDEO](https://video.tv.adobe.com/v/340726?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/328154?quality=12&learn=on){transcript=true}
 
 **Étape précédente**
 

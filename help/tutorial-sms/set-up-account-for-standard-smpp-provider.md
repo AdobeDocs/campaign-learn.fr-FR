@@ -1,5 +1,5 @@
 ---
-title: Configuration d'un compte SMS pour un fournisseur SMPP standard
+title: Configuration d’un compte SMS pour un fournisseur SMPP standard
 description: Découvrez comment configurer un compte SMPP avec Adobe Campaign. Apprenez aussi comment analyser les résultats des diffusions SMS et personnaliser le traitement du SR selon les spécifications de votre fournisseur SMPP. 
 feature: SMS
 thumbnail: 343607.jpg
@@ -28,15 +28,15 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '121'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Configuration d&#39;un compte SMS pour un fournisseur SMPP standard
 
 Découvrez comment configurer un compte SMPP avec Adobe Campaign. Apprenez aussi comment analyser les résultats des diffusions SMS et personnaliser le traitement du SR selon les spécifications de votre fournisseur SMPP.
 
->[!VIDEO](https://video.tv.adobe.com/v/3454242?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/343607?quality=12&learn=on){transcript=true}
 
 Voir [Protocole et paramètres du connecteur SMS](https://experienceleague.adobe.com/fr/docs/campaign-classic/using/sending-messages/sending-messages-on-mobiles/sms-set-up/sms-protocol) pour obtenir plus d’informations sur le protocole SMPP, les détails des paramètres de compte externe ou la résolution des problèmes les plus courants.

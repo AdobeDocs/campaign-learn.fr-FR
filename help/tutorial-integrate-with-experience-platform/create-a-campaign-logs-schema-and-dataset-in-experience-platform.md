@@ -1,5 +1,5 @@
 ---
-title: Création d’un schéma et d’un jeu de données de logs de campagne dans Adobe Experience Platform
+title: Création d’un schéma et d’un jeu de données de journaux Campaign
 description: Découvrez comment créer un schéma et un jeu de données dans Adobe Experience Platform qui peuvent être utilisés pour ingérer des données de logs de campagne dans Platform.
 feature: Data Management
 jira: KT-8161
@@ -28,10 +28,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '68'
-ht-degree: 100%
+source-wordcount: '63'
+ht-degree: 90%
 ---
 # Création d’un schéma et d’un jeu de données de logs de campagne dans Adobe Experience Platform
 

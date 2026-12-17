@@ -1,5 +1,5 @@
 ---
-title: Configurer Campaign pour l’intégration dʼExperience Manager
+title: Configuration de Campaign pour l’intégration à Experience Manager
 description: Découvrez comment configurer l’intégration entre Experience Manager et Campaign, y compris les paramètres importants à prendre en compte et les pièges potentiels à éviter.
 feature: Experience Manager Integration
 jira: KT-9594
@@ -30,13 +30,13 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '60'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Configurer Campaign pour l’intégration dʼExperience Manager
 
 Découvrez comment configurer l’intégration entre Experience Manager et Campaign, y compris les paramètres importants à prendre en compte et les pièges potentiels à éviter.
 
->[!VIDEO](https://video.tv.adobe.com/v/3445898?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/340121?quality=12&learn=on){transcript=true}

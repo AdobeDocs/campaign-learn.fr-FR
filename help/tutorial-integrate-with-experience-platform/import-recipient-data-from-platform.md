@@ -1,5 +1,5 @@
 ---
-title: Importation des données de destinataires d’Experience Platform vers Campaign
+title: Importer les données de destinataire d’Experience Platform vers Campaign
 description: Découvrez comment configurer un compte externe dans Adobe Campaign pour importer les données de destinataires d’Adobe Experience Platform vers Campaign. Découvrez comment créer un workflow pour charger et cibler les destinataires reçus d’Experience Platform.
 feature: Data Management, Workflows
 jira: KT-8173
@@ -31,13 +31,13 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '92'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Importation des données de destinataire depuis Experience Platform et envoi d’un e-mail
 
 Découvrez comment configurer un compte externe dans Adobe Campaign pour importer les données de destinataires d’Adobe Experience Platform vers Campaign. Découvrez comment créer un workflow pour charger et cibler les destinataires reçus d’Experience Platform.
 
->[!VIDEO](https://video.tv.adobe.com/v/3453479?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/336641?quality=12&learn=on){transcript=true}

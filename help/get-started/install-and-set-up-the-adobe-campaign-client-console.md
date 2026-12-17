@@ -1,5 +1,5 @@
 ---
-title: Installation et configuration de la console cliente Adobe Campaign
+title: Installation et configuration de la console cliente Adobe Campaign
 description: Découvrez comment télécharger et installer la console cliente Adobe Campaign, créer et gérer vos connexions à plusieurs environnements et vérifier l'accès à la console cliente Adobe Campaign.
 feature: Client Console
 jira: KT-7827
@@ -29,13 +29,13 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '78'
-ht-degree: 100%
+ht-degree: 88%
 ---
 # Installation et configuration de la console cliente Adobe Campaign
 
 La vidéo suivante explique comment télécharger et installer la console cliente Adobe Campaign, créer et gérer vos connexions à plusieurs environnements et vérifier l&#39;accès à la console cliente Adobe Campaign.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449883?captions=fre_fr&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/335375?quality=12&learn=on){transcript=true}
