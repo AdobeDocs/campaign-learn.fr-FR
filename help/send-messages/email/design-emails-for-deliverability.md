@@ -1,5 +1,5 @@
 ---
-title: Conception d'e-mails pour la délivrabilité
+title: Concevoir des e-mails pour la délivrabilité
 description: Découvrez comment appliquer les bonnes pratiques en matière de délivrabilité à vos diffusions e-mail.
 feature: Email, Deliverability
 jira: KT-7849
@@ -26,10 +26,10 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '46'
-ht-degree: 100%
+ht-degree: 91%
 ---
 # Conception d&#39;e-mails pour la délivrabilité
 

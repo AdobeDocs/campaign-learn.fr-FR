@@ -1,5 +1,5 @@
 ---
-title: Création de validations et de workflows de validation - Introduction
+title: Création de validations et de workflows de validation - Introduction
 description: Découvrez comment configurer différents workflows de validation.
 feature: Workflows, Approvals
 doc-type: feature video
@@ -31,10 +31,10 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '267'
-ht-degree: 100%
+ht-degree: 97%
 ---
 # Création de validations et de workflows de validation - Introduction
 
@@ -53,7 +53,7 @@ Avant d&#39;activer les étapes de validation, l&#39;équipe marketing doit déf
 Si vous disposez du même jeu de validants pour toutes les diffusions de votre workflow de campagne, appliquez la fonctionnalité de validation de la campagne, en configurant les validations et les validants au niveau de la campagne. Les tâches de validation et les validants sont redirigés vers chaque activité de diffusion de votre workflow une fois celui-ci exécuté.
 2. [Configurer des validations pour les diffusions](/help/process-management/create-approvals-and-validation-workflows/configure-approvals-for-deliveries.md) :
 Vous pouvez également configurer les validations au niveau de la diffusion. Si les étapes de validation et les validants des diffusions diffèrent de ceux de la campagne, les paramètres de la diffusion remplacent ceux de la campagne.
-3. [Créer un processus de validation dans un workflow ](/help/process-management/create-approvals-and-validation-workflows/create-approval-process-in-a-workflow.md):
+3. [Créer un processus de validation dans un workflow &#x200B;](/help/process-management/create-approvals-and-validation-workflows/create-approval-process-in-a-workflow.md):
 L’activité de validation permet la création d’un processus de validation au sein d’un workflow. Ainsi, la logique de sélection du ciblage peut être validée avant le lancement de la diffusion. Cela permet également la validation à plusieurs niveaux dans le workflow, si nécessaire.
 
 Pour plus d’informations, consultez la [documentation](https://experienceleague.adobe.com/docs/campaign-classic/using/automating-with-workflows/flow-control-activities/approval.html?lang=fr).

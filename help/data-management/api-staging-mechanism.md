@@ -1,5 +1,5 @@
 ---
-title: Mécanisme d’évaluation des API avec la FFDA
+title: Mécanisme d’évaluation des API avec FFDA
 description: Découvrez comment fonctionne le mécanisme d’évaluation des API avec la Full FDA. Découvrez pourquoi l’évaluation est utilisée, les grands principes de l’évaluation dans Adobe Campaign et comment activer le mécanisme d’évaluation pour une table personnalisée.
 feature: Data Management
 jira: KT-7974
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '78'
-ht-degree: 100%
+ht-degree: 93%
 ---
 # Mécanisme d’évaluation des API avec la FFDA
 

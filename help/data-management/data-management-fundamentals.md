@@ -1,5 +1,5 @@
 ---
-title: Principes fondamentaux de la gestion des données avec les workflows d’Adobe Campaign
+title: Gestion des données avec les workflows Adobe Campaign
 description: Découvrez ce que sont les dimensions de ciblage et les tableaux de travail, ainsi que la manière dont Adobe Campaign gère les données provenant de différentes sources de données.
 feature: Data Management
 jira: KT-9505
@@ -29,10 +29,10 @@ level_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '52'
-ht-degree: 100%
+source-wordcount: '50'
+ht-degree: 88%
 ---
 # Principes fondamentaux de la gestion des données avec les workflows d’Adobe Campaign
 

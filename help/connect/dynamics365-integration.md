@@ -1,5 +1,5 @@
 ---
-title: Intégration de Dynamics 365 avec Adobe Campaign
+title: Intégration de Dynamics 365 à Adobe Campaign
 description: Cette vidéo montre comment intégrer Dynamics 365 avec Adobe Campaign.
 targetaudience: target-audience new;target-audience ongoing
 feature: Microsoft CRM Integration
@@ -31,10 +31,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
-source-wordcount: '38'
-ht-degree: 100%
+source-wordcount: '36'
+ht-degree: 83%
 ---
 # Intégration de Dynamics 365 avec Adobe Campaign
 

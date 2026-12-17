@@ -1,5 +1,5 @@
 ---
-title: Personnalisation des e-mails à l'aide de blocs de contenu dynamique
+title: Personnalisation Des E-Mails À L’Aide De Blocs De Contenu Dynamique
 description: Découvrez comment créer des blocs de contenu dynamiques et comment les utiliser pour personnaliser le contenu de votre diffusion e-mail.
 feature: Personalization, Email
 jira: KT-7941
@@ -32,10 +32,10 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 369f9c3691b6326e521ebc9139aac1d2ee7c3ce2
+source-git-commit: 799a742bf10fea4e6cdafac48f226cc582748b62
 workflow-type: tm+mt
 source-wordcount: '105'
-ht-degree: 100%
+ht-degree: 94%
 ---
 # Personnalisation des e-mails à l&#39;aide de blocs de contenu dynamique
 
